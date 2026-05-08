@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>草地贪夜蛾智能问答助手</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-mark">P</div>
+          <div>
+            <p class="brand-title">PestVision</p>
+            <p class="brand-subtitle">草地贪夜蛾知识助手</p>
+          </div>
+        </div>
+
+        <section class="side-card">
+          <h2>可以问什么？</h2>
+          <button class="prompt-chip" data-question="草地贪夜蛾幼虫有什么特征？">幼虫识别特征</button>
+          <button class="prompt-chip" data-question="草地贪夜蛾主要危害什么作物？">危害作物</button>
+          <button class="prompt-chip" data-question="草地贪夜蛾应该怎么防治？">防治建议</button>
+          <button class="prompt-chip" data-question="如果小程序识别出草地贪夜蛾，我下一步该怎么办？">识别后怎么办</button>
+        </section>
+
+        <p class="side-note">回答基于项目知识库生成，仅供学习和参考；实际防治请结合当地农技部门指导。</p>
+      </aside>
+
+      <main class="chat-main">
+        <header class="chat-header">
+          <div>
+            <p class="eyebrow">Fall Armyworm RAG Assistant</p>
+            <h1>草地贪夜蛾智能问答助手</h1>
+          </div>
+          <span class="status-dot">在线</span>
+        </header>
+
+        <section class="messages" id="messages" aria-live="polite">
+          <article class="message assistant">
+            <div class="avatar">AI</div>
+            <div class="bubble">
+              <p>你好，我可以根据知识库回答草地贪夜蛾识别、防治、危害症状和田间处置相关问题。</p>
+              <p class="hint">你可以直接提问，也可以点击左侧示例问题。</p>
+            </div>
+          </article>
+        </section>
+
+        <form class="composer" id="chatForm">
+          <textarea id="question" rows="1" placeholder="向草地贪夜蛾知识库提问..." autocomplete="off"></textarea>
+          <button id="sendButton" type="submit">发送</button>
+        </form>
+      </main>
+    </div>
+    <script src="/static/app.js"></script>
+  </body>
+</html>
